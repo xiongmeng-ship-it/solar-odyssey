@@ -4,6 +4,8 @@
 
 A cinematic 3D solar-system exploration game. Depart Earth orbit, pilot your spacecraft, and scan all eight planets. All in-game text is English.
 
+The new twin-engine spacecraft flies through a deeper star field with layered clouds, detailed planetary surfaces, and a brighter atmosphere around Earth. The follow camera pulls in near obstacles, and assisted cruise guides you over or under Saturn's rings.
+
 ## Play
 
 Open the game link in a current desktop browser with WebGL enabled. Select **Launch Mission**, then press **F** to scan Earth. Pick another destination and press **C** for assisted cruise.
@@ -32,4 +34,4 @@ This repository's `index.html` is the complete standalone production game. All s
 
 The source project supports `npm test`, `npm run build`, and `npm run build:offline`. To update this hosted edition, rebuild the offline HTML and replace `index.html`.
 
-The game includes eight behavioral tests covering flight, scan progress, save recovery, collision protection, and all 56 directed interplanetary cruise routes. No external image or model services are used.
+The game includes 12 behavioral tests covering flight, scan progress, save recovery, camera clearance, collision protection, and all 56 directed interplanetary cruise routes. No external image or model services are used.
